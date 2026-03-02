@@ -1,0 +1,1 @@
+作为GlobalInsight项目的前端部分，SpringBoot搭建的高并发 Web 服务，用以展示Flink 算出的实时热搜
